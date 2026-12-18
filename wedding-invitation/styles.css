@@ -64,7 +64,8 @@ main { max-width: var(--content-width); margin: 0 auto; background: var(--surfac
 main > section { background: #fff; }
 main > section:nth-child(even of section:not([hidden], :where(#ceremonyGuide))) { background: var(--section-bg); }
 html[lang="ja"] :is(#ceremonyGuide, .hero-ceremony-link) { display: none; }
-html[lang="ko"] main > :is(#ceremonyGuide, #rsvp) { background: #fff; }
+html[lang="ko"] #rsvp { display: none; }
+html[lang="ko"] main > #ceremonyGuide { background: #fff; }
 html[lang="ko"] main > #photoDrop { background: var(--section-bg); }
 .section-overline { margin: 0 0 4px; font-size: var(--section-heading-size); line-height: 1.5; font-weight: 650; letter-spacing: .24em; color: var(--accent); }
 .section-title { margin: 0; font-size: var(--section-heading-size); line-height: 1.5; letter-spacing: -.025em; font-weight: 580; }
