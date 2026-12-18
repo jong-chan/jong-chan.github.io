@@ -10,18 +10,11 @@
   <link rel="alternate" hreflang="ja" href="https://jong-chan.github.io/ceremony-guide/ja/">
   <link rel="stylesheet" href="../styles.css">
   <style>
-    .guest-guide h2, .guest-guide p {
-      writing-mode: vertical-rl;
-      line-break: strict;
-      text-align: start;
-    }
-    .vertical-number { text-combine-upright: all; }
-    .guest-guide { gap: 18px; }
+    .guest-guide { gap: 18px; grid-template-columns: minmax(0, 1fr); }
     .guest-guide li, .guest-guide li:last-child {
       display: flex;
-      flex-direction: row-reverse;
+      flex-direction: column;
       align-items: flex-start;
-      justify-content: center;
       gap: 12px;
       min-width: 0;
       padding: clamp(12px, 1.8vw, 18px);
@@ -32,8 +25,8 @@
     }
     .guest-guide li:nth-child(even) { background: #f9e9ee; }
     .card-sign {
-      display: grid;
-      justify-items: center;
+      display: flex;
+      align-items: center;
       gap: 8px;
       color: var(--accent);
     }
@@ -46,7 +39,6 @@
     }
     .guest-guide p {
       margin: 0;
-      inline-size: 19rem;
       font-size: .9375rem;
       line-height: 1.65;
     }
@@ -88,7 +80,7 @@
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 20V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v8m-8 3h13v-2a1 1 0 0 0-1-1H6m12 3v4"/></svg>
         </div>
         <h2>お食事のお席</h2>
-        <p>第<span class="vertical-number">1</span>部の挙式をご覧いただいたお席で、そのままお食事をお楽しみください。</p>
+        <p>第1部の挙式をご覧いただいたお席で、そのままお食事をお楽しみください。</p>
       </li>
       <li>
         <div class="card-sign">
