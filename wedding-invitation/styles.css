@@ -62,10 +62,14 @@ main { max-width: var(--content-width); margin: 0 auto; background: var(--surfac
 .section { padding: 100px 56px; text-align: center; border-top: 1px solid var(--line); }
 /* 숨긴 섹션은 순서에서 제외해 각 언어에서 보이는 구역끼리 번갈아 표시합니다. */
 main > section { background: #fff; }
-main > section:nth-child(even of section:not([hidden])) { background: var(--section-bg); }
+main > section:nth-child(even of section:not([hidden], :where(#ceremonyGuide))) { background: var(--section-bg); }
+html[lang="ja"] #ceremonyGuide { display: none; }
+html[lang="ko"] main > :is(#ceremonyGuide, #rsvp) { background: #fff; }
+html[lang="ko"] main > #photoDrop { background: var(--section-bg); }
 .section-overline { margin: 0 0 4px; font-size: var(--section-heading-size); line-height: 1.5; font-weight: 650; letter-spacing: .24em; color: var(--accent); }
 .section-title { margin: 0; font-size: var(--section-heading-size); line-height: 1.5; letter-spacing: -.025em; font-weight: 580; }
 .section-description { margin: 17px 0 34px; font-size: 13px; color: var(--muted); }
+.ceremony-guide-description { max-width: 360px; margin: 14px auto 0; word-break: keep-all; }
 .small-rule { width: 32px; height: 1px; background: var(--accent); margin: 26px auto; }
 
 .hero { padding: 28px 0 52px; text-align: center; }
