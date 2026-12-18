@@ -10,20 +10,11 @@
   <link rel="alternate" hreflang="ja" href="https://jong-chan.github.io/ceremony-guide/ja/">
   <link rel="stylesheet" href="../styles.css">
   <style>
-    .ja-heading {
-      display: flex;
-      flex-direction: row-reverse;
-      justify-content: center;
-      gap: 1rem;
-      margin-top: 1.5rem;
-    }
-    .ja-heading h1, .ja-heading .date, .guest-guide h2, .guest-guide p {
+    .guest-guide h2, .guest-guide p {
       writing-mode: vertical-rl;
       line-break: strict;
       text-align: start;
     }
-    .ja-heading h1 { margin: 0; letter-spacing: .08em; }
-    .ja-heading .date { line-height: 1.6; }
     .vertical-number { text-combine-upright: all; }
     .guest-guide { gap: 18px; }
     .guest-guide li, .guest-guide li:last-child {
@@ -33,7 +24,7 @@
       justify-content: center;
       gap: 12px;
       min-width: 0;
-      padding: clamp(12px, 3vw, 22px);
+      padding: clamp(12px, 1.8vw, 18px);
       border: 1px solid #d7b5c1;
       border-top: 3px solid #aa647d;
       background: #fffdfc;
@@ -59,8 +50,8 @@
       font-size: .9375rem;
       line-height: 1.65;
     }
-    @media (min-width: 45rem) {
-      .guest-guide { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    @media (min-width: 50rem) {
+      .guest-guide { grid-template-columns: repeat(3, minmax(0, 1fr)); }
     }
   </style>
 </head>
@@ -71,10 +62,8 @@
         <a lang="ko" hreflang="ko" href="../">한국어</a>
         <a lang="ja" hreflang="ja" href="../ja/" aria-current="page">日本語</a>
       </nav>
-      <div class="ja-heading">
-        <h1>結婚式のご案内</h1>
-        <p class="date"><time datetime="2027-04-17T14:30:00+09:00"><span class="vertical-number">2027</span>年4月<span class="vertical-number">17</span>日（土）午後2時<span class="vertical-number">30</span>分</time></p>
-      </div>
+      <h1>結婚式のご案内</h1>
+      <p class="date"><time datetime="2027-04-17T14:30:00+09:00">2027年4月17日（土）午後2時30分</time></p>
     </header>
     <ol class="program guest-guide" role="list">
       <li>
