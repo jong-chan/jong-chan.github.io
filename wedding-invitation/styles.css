@@ -63,7 +63,7 @@ main { max-width: var(--content-width); margin: 0 auto; background: var(--surfac
 /* 숨긴 섹션은 순서에서 제외해 각 언어에서 보이는 구역끼리 번갈아 표시합니다. */
 main > section { background: #fff; }
 main > section:nth-child(even of section:not([hidden], :where(#ceremonyGuide))) { background: var(--section-bg); }
-html[lang="ja"] #ceremonyGuide { display: none; }
+html[lang="ja"] :is(#ceremonyGuide, .hero-ceremony-link) { display: none; }
 html[lang="ko"] main > :is(#ceremonyGuide, #rsvp) { background: #fff; }
 html[lang="ko"] main > #photoDrop { background: var(--section-bg); }
 .section-overline { margin: 0 0 4px; font-size: var(--section-heading-size); line-height: 1.5; font-weight: 650; letter-spacing: .24em; color: var(--accent); }
@@ -123,6 +123,18 @@ html[lang="ko"] main > #photoDrop { background: var(--section-bg); }
 .hero-couple > span { white-space: nowrap; }
 .hero-heart { font-size: .75em; }
 .hero-datetime, .hero-venue { margin: 0; font-size: clamp(16px, 4.4vw, 21px); line-height: 1.6; }
+.hero-ceremony-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 44px;
+  color: var(--accent);
+  font-size: 14px;
+  font-weight: 650;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.hero-ceremony-link span { display: inline-block; }
 html[lang="ja"] .hero-couple { font-size: clamp(16px, 4.2vw, 24px); gap: 8px; }
 
 .invitation-text { margin: 0 auto; white-space: pre-line; font-size: 15px; line-height: 2.4; word-break: keep-all; }
