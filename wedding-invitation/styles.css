@@ -69,7 +69,34 @@ html[lang="ko"] main > #photoDrop { background: var(--section-bg); }
 .section-overline { margin: 0 0 4px; font-size: var(--section-heading-size); line-height: 1.5; font-weight: 650; letter-spacing: .24em; color: var(--accent); }
 .section-title { margin: 0; font-size: var(--section-heading-size); line-height: 1.5; letter-spacing: -.025em; font-weight: 580; }
 .section-description { margin: 17px 0 34px; font-size: 13px; color: var(--muted); }
-.ceremony-guide-description { max-width: 360px; margin: 14px auto 0; word-break: keep-all; }
+#ceremonyGuideHeading { color: var(--accent); font-weight: 700; }
+.ceremony-program {
+  max-width: 420px;
+  margin: 24px auto 0;
+  padding: 0 clamp(16px, 5vw, 26px);
+  border: 1px solid var(--line);
+  border-top: 3px solid var(--accent);
+  border-radius: var(--radius);
+  background: var(--section-bg);
+  text-align: left;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+.ceremony-program-part { padding: 18px 0; }
+.ceremony-program-part + .ceremony-program-part { border-top: 1px solid var(--line); }
+.ceremony-program-part h3 { margin: 0; font-size: 16px; font-weight: 700; }
+.ceremony-program-part h3 span {
+  display: inline-block;
+  margin-right: 5px;
+  padding: 2px 9px;
+  border-radius: 999px;
+  background: var(--soft);
+  color: var(--accent);
+  font-size: 13px;
+  white-space: nowrap;
+}
+.ceremony-program-part p { margin: 8px 0 0; color: var(--muted); font-size: 14px; }
+.ceremony-program-part strong { color: var(--text); }
 .small-rule { width: 32px; height: 1px; background: var(--accent); margin: 26px auto; }
 
 .hero { padding: 28px 0 52px; text-align: center; }
